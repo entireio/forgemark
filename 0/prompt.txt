@@ -1,0 +1,23 @@
+# AGENTS.md instructions for /Users/jkcso/Projects/forgemark
+
+<INSTRUCTIONS>
+# User workflow preferences
+
+For every Entire Trail you create or work on, keep looping through review, fixes, relevant tests, pushing changes, and rechecking findings until there are no open findings, including stale findings. Resolve findings only after verifying the fix or documenting why the finding is no longer applicable; do not dismiss findings just to reach zero. Check for newly arriving automated findings after each push. If blocked, report the specific blocker and remaining findings honestly. Do not merge unless the user authorizes it. This preference supersedes the earlier request to intentionally leave findings open.
+
+--- project-doc ---
+
+<!-- entire-agent:begin -->
+Read .entire/agent-guide.md for this repository's workflow, source inspection, and verification guidance.
+@.entire/agent-guide.md
+<!-- entire-agent:end -->
+
+</INSTRUCTIONS>
+
+<environment_context>
+  <cwd>/Users/jkcso/Projects/forgemark</cwd>
+  <shell>zsh</shell>
+  <current_date>2026-11-02</current_date>
+  <timezone>America/New_York</timezone>
+  <filesystem><workspace_roots><root>/Users/jkcso/Projects/forgemark</root></workspace_roots><permission_profile type="disabled"><file_system type="unrestricted" /></permission_profile></filesystem>
+</environment_context>
